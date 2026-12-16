@@ -3639,3 +3639,12 @@ jgassens/ChemDraft	gh_topic:tauri	2026-12-15
 BetterMouseNA/bettermouse-dist	cask	2026-12-15
 josephdadams/TallyArbiter	cask	2026-12-15
 saurabhav88/EnviousWispr	cask	2026-12-15
+pibotspace/PiBot	gh_topic:desktop-app	2026-12-16
+PaulLeCam/react-native-electron	gh_topic:electron	2026-12-16
+madonchik123/SteamInRust	gh_topic:desktop-app	2026-12-16
+AoharuCat/Closure	gh_topic:electron	2026-12-16
+Valen-Team/open-skydive	gh_topic:electron	2026-12-16
+nekosilverfox/Qt	gh_topic:qt	2026-12-16
+yuhaojie217/antigravity-community-kit	gh_topic:electron	2026-12-16
+ivoras/EncryptedNotepad2	gh_topic:desktop-app	2026-12-16
+hengfengliya/beayy	gh_topic:tauri	2026-12-16
