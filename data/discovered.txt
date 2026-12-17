@@ -3648,3 +3648,13 @@ nekosilverfox/Qt	gh_topic:qt	2026-12-16
 yuhaojie217/antigravity-community-kit	gh_topic:electron	2026-12-16
 ivoras/EncryptedNotepad2	gh_topic:desktop-app	2026-12-16
 hengfengliya/beayy	gh_topic:tauri	2026-12-16
+gnehs/subtitle-translator	gh_topic:electron	2026-12-17
+daedlock/hyperbox	gh_topic:desktop-app	2026-12-17
+void75109/PrismLauncher-Easy-Instances	gh_topic:qt	2026-12-17
+bruc3van/dsmatrix	gh_topic:electron	2026-12-17
+FelicianoTech/pocket-casts-desktop-app	gh_topic:electron	2026-12-17
+LoserDenji/Bitchord-Desktop-Revived	gh_topic:desktop-app	2026-12-17
+livrasand/Updainium	gh_topic:tauri	2026-12-17
+harrywang/suzuri	cask	2026-12-17
+runcat-dev/RunCatNeo	cask	2026-12-17
+ryleighnewman/InputConfig	cask	2026-12-17
